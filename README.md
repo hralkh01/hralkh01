@@ -8,6 +8,8 @@ Majoring in Computer Science and Engineering at J.B speed school of engineering 
 
 # GitHub Stats
 
+# GitHub Stats
+
 <div align="center">
 
 <img height="150" src="https://github-readme-stats.vercel.app/api?username=hralkh01&bg_color=FF8C42&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&show_icons=true&hide_title=true" />
