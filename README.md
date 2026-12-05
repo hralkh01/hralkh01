@@ -3,7 +3,9 @@ Majoring in Computer Science and Engineering at J.B speed school of engineering 
 # Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,java,js,ts,c,cpp,py,mysql,git,linux" />
+
+<img src="https://skillicons.dev/icons?i=html,css,java,js,ts,c,cpp,py,mysql,git,linux" />
+
 </div>
 
 # GitHub Stats
@@ -21,5 +23,7 @@ Majoring in Computer Science and Engineering at J.B speed school of engineering 
 # Contribution Graph
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/hralkh01/hralkh01/output/github-contribution-grid-snake-dark.svg?v=2" />
+
+<img src="https://raw.githubusercontent.com/hralkh01/hralkh01/output/github-contribution-grid-snake-dark.svg" />
+
 </div>
