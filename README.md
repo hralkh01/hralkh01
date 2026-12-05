@@ -24,6 +24,6 @@ Majoring in Computer Science and Engineering at J.B speed school of engineering 
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/ff8c00/hralkh01" />
+<img src="https://raw.githubusercontent.com/hralkh01/hralkh01/output/github-contribution-grid-snake.svg" />
 
 </div>
